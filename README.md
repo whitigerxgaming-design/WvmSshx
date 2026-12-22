@@ -1,4 +1,4 @@
-                     🌟 POOKIE CLOUD VPS Bot
+                     🌟 Wexor CLOUD VPS Bot
                
 A fully automated Discord bot for creating and managing LXC/LXD VPS containers.
 
