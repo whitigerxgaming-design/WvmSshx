@@ -2,7 +2,7 @@
                
 A fully automated Discord bot for creating and managing LXC/LXD VPS containers.
 
-Made by SHIFA for POOKIE CLOUD
+Made by WHITIGER for Wexor CLOUD
 
 ✨ Features
 Create, delete, resize, suspend and reinstall VPS containers from Discord
@@ -23,7 +23,7 @@ Run these commands as root on your VPS:
 ```
 apt update && apt install git -y
 git clone https://github.com/whitigerxgaming-design/WvmSshx.git
-cd PookieCloud-VPS-BOT
+cd WvmSshx
 chmod +x install.sh
 ./install.sh
 ```
