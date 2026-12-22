@@ -22,7 +22,7 @@ Run these commands as root on your VPS:
 
 ```
 apt update && apt install git -y
-git clone https://github.com/PookieCloud/PookieCloud-VPS-BOT.git
+git clone https://github.com/whitigerxgaming-design/WvmSshx.git
 cd PookieCloud-VPS-BOT
 chmod +x install.sh
 ./install.sh
